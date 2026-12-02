@@ -15,6 +15,7 @@ Most of my work lives in private client repositories. The case studies on my sit
 ## Public code
 
 - [perdiem-frontend](https://github.com/speedeh/perdiem-frontend): a mobile-first restaurant menu app in React 19 and TypeScript, with unit, end-to-end and accessibility tests.
+- [perdiem-backend](https://github.com/speedeh/perdiem-backend): its API, an Express and TypeScript proxy for the Square catalogue with caching, verified webhooks and tests.
 
 ## Stack
 
